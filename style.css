@@ -1,0 +1,435 @@
+.PC {
+    background-color: #ffffff;
+    width: 100%;
+    min-width: 1200px;
+    height: 5994px;
+    position: relative;
+}
+
+.PC .rectangle {
+    top: 0;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .div {
+    top: 883px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .rectangle-2 {
+    top: 1766px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .rectangle-3 {
+    top: 2417px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .rectangle-4 {
+    top: 3300px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .rectangle-5 {
+    top: 4183px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .text-wrapper {
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    width: 560px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+}
+
+.PC .text-wrapper-2 {
+    position: absolute;
+    top: 913px;
+    left: 20px;
+    width: 500px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-3 {
+    top: 1793px;
+    position: absolute;
+    left: 20px;
+    width: 365px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-4 {
+    top: 2444px;
+    position: absolute;
+    left: 20px;
+    width: 365px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-5 {
+    top: 3327px;
+    position: absolute;
+    left: 20px;
+    width: 365px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-6 {
+    top: 4210px;
+    position: absolute;
+    left: 20px;
+    width: 365px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-7 {
+    position: absolute;
+    top: 28px;
+    left: 878px;
+    width: 293px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+}
+
+.PC .text-wrapper-8 {
+    position: absolute;
+    top: 913px;
+    left: 844px;
+    width: 327px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-9 {
+    position: absolute;
+    top: 1798px;
+    left: 1036px;
+    width: 142px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-10 {
+    top: 2444px;
+    width: 144px;
+    position: absolute;
+    left: 1036px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-11 {
+    top: 3327px;
+    width: 144px;
+    position: absolute;
+    left: 1036px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .text-wrapper-12 {
+    top: 4210px;
+    width: 135px;
+    position: absolute;
+    left: 1036px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 600;
+    color: #000000;
+    font-size: 36px;
+    letter-spacing: 0;
+    line-height: 47px;
+    white-space: nowrap;
+}
+
+.PC .svg {
+    position: absolute;
+    top: 909px;
+    left: 1120px;
+    width: 58px;
+    height: 58px;
+}
+
+.PC .img {
+    top: 1792px;
+    position: absolute;
+    left: 1120px;
+    width: 58px;
+    height: 58px;
+}
+
+.PC .svg-2 {
+    top: 2438px;
+    position: absolute;
+    left: 1120px;
+    width: 58px;
+    height: 58px;
+}
+
+.PC .svg-3 {
+    top: 3321px;
+    position: absolute;
+    left: 1120px;
+    width: 58px;
+    height: 58px;
+}
+
+.PC .svg-4 {
+    top: 4204px;
+    position: absolute;
+    left: 1120px;
+    width: 58px;
+    height: 58px;
+}
+
+.PC .image {
+    position: absolute;
+    top: 993px;
+    left: 20px;
+    width: 1160px;
+    height: 773px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-2 {
+    top: 1876px;
+    left: 420px;
+    width: 360px;
+    height: 541px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-3 {
+    top: 1876px;
+    left: 20px;
+    width: 360px;
+    height: 541px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-4 {
+    top: 1876px;
+    left: 820px;
+    width: 360px;
+    height: 541px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-5 {
+    top: 2527px;
+    left: 20px;
+    width: 1160px;
+    height: 773px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-6 {
+    top: 3410px;
+    left: 20px;
+    width: 1160px;
+    height: 773px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-7 {
+    top: 4293px;
+    left: 20px;
+    width: 1160px;
+    height: 829px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .image-8 {
+    top: 5232px;
+    left: 20px;
+    width: 1160px;
+    height: 652px;
+    position: absolute;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .rectangle-6 {
+    top: 5232px;
+    left: 20px;
+    width: 1160px;
+    height: 652px;
+    background: linear-gradient(90deg,
+            rgba(33, 33, 33, 1) 0%,
+            rgba(115, 115, 115, 0) 100%);
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .order-a-website {
+    position: absolute;
+    top: 5332px;
+    left: 68px;
+    width: 495px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 400;
+    color: transparent;
+    font-size: 40px;
+    letter-spacing: 0;
+    line-height: 40px;
+}
+
+.PC .span {
+    font-weight: 200;
+    color: #ffffff;
+}
+
+.PC .rectangle-7 {
+    top: 5122px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .rectangle-8 {
+    top: 5884px;
+    left: 0;
+    width: 1200px;
+    height: 110px;
+    background-color: #f8f8f8;
+    position: absolute;
+    border-radius: 20px;
+}
+
+.PC .p {
+    position: absolute;
+    top: 5927px;
+    left: 215px;
+    width: 770px;
+    font-family: "Kodchasan", Helvetica;
+    font-weight: 200;
+    color: #000000;
+    font-size: 20px;
+    letter-spacing: 0;
+    line-height: 26px;
+    white-space: nowrap;
+}
+
+.PC .pexels-shvets {
+    position: absolute;
+    top: 110px;
+    left: 20px;
+    width: 1160px;
+    height: 773px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.PC .vector {
+    position: absolute;
+    width: 3.17%;
+    height: 0;
+    top: 0;
+    left: 94.97%;
+}
